@@ -16,7 +16,7 @@ LightSeek Foundation is a [Silver Member](https://pytorch.org/members) of the Py
 
 **[TorchSpec](https://github.com/lightseekorg/TorchSpec)**: TorchSpec is a PyTorch native library for training speculative decoding models.
 
-**[TokenSpeed](https://github.com/lightseekorg/tokenspeed)**: TokenSpeed is a speed-of-light LLM inference engine.
+**[TokenSpeed](https://github.com/lightseekorg/tokenspeed)**: TokenSpeed is a speed-of-light LLM inference engine. TokenSpeed is the **Switzerland** of open-source LLM inference engines: neutral because it's backed by the non-profit [LightSeek Foundation](https://lightseek.org/) rather than a commercial company, with **serious hardware and engineering support** from vendors like NVIDIA and AMD.
 
 ## Sponsors and Partners
 
