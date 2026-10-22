@@ -4,6 +4,13 @@
 
 LightSeek Foundation is a [Silver Member](https://pytorch.org/members) of the PyTorch Foundation.
 
+> “Efficient inference is essential to making AI accessible at global scale, and we believe the infrastructure behind it must be open.”
+>
+> — Yineng Zhang, President and Governing Board, LightSeek Foundation
+
+Read the **full statement** in the PyTorch Foundation [announcement](https://pytorch.org/blog/pytorch-foundation-welcomes-nine-new-members-as-momentum-builds-around-open-source-ai-center-of-gravity/).
+
+
 ## Governance and Disclaimer
 
 **[Governance](https://lightseek.org/governance)**: LightSeek Foundation is a 501(c)(3) nonprofit governed by a one-director-one-vote board, while project maintainers make day-to-day technical decisions through open repository processes.
