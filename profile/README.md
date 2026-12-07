@@ -13,7 +13,7 @@ Read the **full statement** in the PyTorch Foundation [announcement](https://pyt
 
 ## Governance and Disclaimer
 
-**[Governance](https://lightseek.org/governance)**: LightSeek Foundation is a 501(c)(3) nonprofit governed by a one-director-one-vote board, while project maintainers make day-to-day technical decisions through open repository processes.
+**[Governance](https://lightseek.org/governance)**: LightSeek Foundation is a 501(c)(3) nonprofit governed by a [one-director-one-vote board](https://lightseek.org/people#governing-board), while project maintainers make day-to-day technical decisions through open repository processes.
 
 **[Disclaimer](https://lightseek.org/disclaimer)**: LightSeek Foundation and its projects operate on a **vendor-neutral, inclusive basis**, treating all ecosystem participants **equally** without implying affiliation, endorsement, exclusivity, or preferential treatment.
 
